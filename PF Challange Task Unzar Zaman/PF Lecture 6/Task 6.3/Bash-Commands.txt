@@ -1,0 +1,2 @@
+gcc -std=c17 -Wall -Wextra -pedantic 6.3.c -lm -o 6.3
+./6.3

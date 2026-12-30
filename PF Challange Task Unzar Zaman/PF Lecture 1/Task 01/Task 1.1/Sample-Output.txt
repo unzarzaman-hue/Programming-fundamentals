@@ -1,0 +1,14 @@
+SAMPLE OUTPUTS
+
+PART A: DIVISION
+
+Enter A: 47
+Enter B: 5
+Quotient = 9
+Remainder = 2
+
+PART B: GCD
+
+Enter A: 252
+Enter B: 105
+GCD = 21

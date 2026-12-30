@@ -1,0 +1,2 @@
+gcc -std=c17 -Wall -Wextra -pedantic 5.4.c -o pascal
+./pascal

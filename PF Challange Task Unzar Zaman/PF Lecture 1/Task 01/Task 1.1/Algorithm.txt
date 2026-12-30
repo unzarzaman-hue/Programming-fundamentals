@@ -1,0 +1,26 @@
+TASK 01 (1.1) - ALGORITHMS
+
+PART A: DIVISION USING REPEATED SUBTRACTION
+
+1. Start.
+2. Input two positive integers A and B.
+3. If A <= 0 or B <= 0, display an error message and stop.
+4. Set Q = 0.
+5. Set R = A.
+6. While R is greater than or equal to B:
+   a. Set R = R - B.
+   b. Set Q = Q + 1.
+7. Display Q as the quotient.
+8. Display R as the remainder.
+9. Stop.
+
+PART B: GCD USING EUCLID'S SUBTRACTION METHOD
+
+1. Start.
+2. Input two positive integers A and B.
+3. If A <= 0 or B <= 0, display an error message and stop.
+4. While A is not equal to B:
+   a. If A > B, set A = A - B.
+   b. Otherwise, set B = B - A.
+5. Display A as the GCD.
+6. Stop.

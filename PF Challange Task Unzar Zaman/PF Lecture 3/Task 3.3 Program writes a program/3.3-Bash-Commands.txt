@@ -1,0 +1,15 @@
+# Lecture 03 - Task 3.3
+# Compile the program that generates another C program
+gcc -std=c17 -Wall -Wextra -pedantic gen.c -o gen
+
+# Run it and save its generated C source
+./gen > hello2.c
+
+# Compile the generated C program
+gcc -std=c17 -Wall -Wextra -pedantic hello2.c -o hello2
+
+# Run the generated program
+./hello2
+
+# Optional: compare with handtyped.c if you created that file
+diff -u hello2.c handtyped.c

@@ -1,0 +1,5 @@
+# Compile (the conversion warning is expected for this investigation)
+gcc -std=c17 -Wall -Wextra -pedantic 4.3.c -o 4.3
+
+# Run
+./4.3

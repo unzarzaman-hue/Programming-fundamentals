@@ -1,0 +1,36 @@
+LECTURE 02 - TASK 2.2
+COMPILATION COMMANDS
+
+1. Test Program1.c using the C89 standard:
+gcc -std=c89 -Wall Program1.c -o Program1
+
+2. Test Program1.c using the C17 standard with strict errors:
+gcc -std=c17 -Wall -Wextra -pedantic-errors Program1.c -o Program1
+
+3. Compile Program2.c using the C17 standard:
+gcc -std=c17 -Wall -Wextra Program2.c -o Program2
+
+4. Compile Program3.c using the C17 standard:
+gcc -std=c17 -Wall -Wextra Program3.c -o Program3
+
+PREPROCESSOR COMMANDS
+
+5. Preprocess Program1.c (without stdio.h):
+gcc -E Program1.c -o WithoutHeader.i
+
+6. Preprocess Program2.c (with stdio.h):
+gcc -E Program2.c -o WithHeader.i
+
+RUN COMMANDS
+
+7. Run Program2:
+./Program2
+
+8. Run Program3:
+./Program3
+
+NOTE
+- Run these commands in the terminal from the folder containing the .c files.
+- On Windows Command Prompt, executable run commands can be written as Program2.exe and Program3.exe if GCC creates .exe files.
+- Program1.c intentionally omits the printf declaration to investigate compiler diagnostics.
+- The output and warnings can vary depending on the GCC version and system.

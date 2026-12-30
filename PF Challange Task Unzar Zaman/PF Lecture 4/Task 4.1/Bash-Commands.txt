@@ -1,0 +1,5 @@
+# Compile
+gcc -std=c17 -Wall -Wextra -pedantic 4.1.c -o 4.1
+
+# Run
+./4.1

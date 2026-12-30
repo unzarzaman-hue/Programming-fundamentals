@@ -1,0 +1,76 @@
+TASK 2.3 - STANDARD LIBRARY DETECTIVE
+COMPILATION COMMANDS
+
+Main C file: lib.c
+
+1. Compile on Linux (GCC):
+gcc -std=c17 -Wall -Wextra -pedantic lib.c -lm -o lib
+
+2. Run on Linux:
+./lib
+
+3. Compile on Windows (GCC / MinGW):
+gcc -std=c17 -Wall -Wextra -pedantic lib.c -o lib.exe
+
+4. Run on Windows CMD:
+lib.exe
+
+
+PREPROCESSING COMMANDS (REQUIREMENT 2)
+
+First create these small source files, each containing only the shown include line:
+
+headers_string.c
+#include <string.h>
+
+headers_math.c
+#include <math.h>
+
+headers_stdlib.c
+#include <stdlib.h>
+
+headers_ctype.c
+#include <ctype.h>
+
+headers_time.c
+#include <time.h>
+
+headers_limits.c
+#include <limits.h>
+
+Preprocess the files:
+
+gcc -std=c17 -E headers_string.c -o headers_string.i
+gcc -std=c17 -E headers_math.c -o headers_math.i
+gcc -std=c17 -E headers_stdlib.c -o headers_stdlib.i
+gcc -std=c17 -E headers_ctype.c -o headers_ctype.i
+gcc -std=c17 -E headers_time.c -o headers_time.i
+gcc -std=c17 -E headers_limits.c -o headers_limits.i
+
+Search the preprocessed output for the names:
+
+Windows CMD:
+findstr /n /i "strlen memcpy" headers_string.i
+findstr /n /i "sqrt pow" headers_math.i
+findstr /n /i "rand malloc abs exit" headers_stdlib.i
+findstr /n /i "toupper isdigit" headers_ctype.i
+findstr /n /i "time" headers_time.i
+findstr /n /i "INT_MAX" headers_limits.i
+
+Linux:
+grep -nE "strlen|memcpy" headers_string.i
+grep -nE "sqrt|pow" headers_math.i
+grep -nE "rand|malloc|abs|exit" headers_stdlib.i
+grep -nE "toupper|isdigit" headers_ctype.i
+grep -n "time" headers_time.i
+grep -n "INT_MAX" headers_limits.i
+
+NOTES:
+- strlen and memcpy: <string.h>
+- sqrt and pow: <math.h>
+- rand, malloc, abs and exit: <stdlib.h>
+- toupper and isdigit: <ctype.h>
+- time: <time.h>
+- INT_MAX: <limits.h>
+- On Linux, -lm links the math library needed by sqrt() and pow().
+- Keep the generated .i files as preprocessing evidence for the assignment.

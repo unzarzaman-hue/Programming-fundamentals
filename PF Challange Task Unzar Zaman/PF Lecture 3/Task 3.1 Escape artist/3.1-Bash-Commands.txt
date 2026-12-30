@@ -1,0 +1,6 @@
+# Lecture 03 - Task 3.1
+# Compile
+gcc -std=c17 -Wall -Wextra -pedantic 3.1.c -o 3.1
+
+# Run
+./3.1
